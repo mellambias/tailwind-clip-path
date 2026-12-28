@@ -64,7 +64,7 @@ module.exports = plugin(function ({ matchUtilities, addUtilities, theme, e }) {
         }),
       };
     }, {});
-    matchUtilities(ruleWithParams);
+    matchUtilities(ruleWithParams, { values: {} });
   }
 
   function setRule(values, className, cssRule) {
